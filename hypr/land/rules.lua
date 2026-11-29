@@ -42,6 +42,15 @@ hl.window_rule({
 	float =		true,
 })
 
+hl.window_rule({
+	name = "floating-workspace",
+
+	match = { workspace = "special:Home" },
+
+	size	=  { "1400", "700" },
+	float	= true,
+	center	= true,
+})
 
 for i = 1, 5 do
     hl.workspace_rule({
