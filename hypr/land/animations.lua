@@ -6,7 +6,7 @@ hl.curve("quick",          { type = "bezier", points = { {0.15, 0},    {0.1, 1} 
 
 
 hl.curve("suspension",     { type = "spring", mass = 0.7,   stiffness = 200, dampening = 30 })
-hl.curve("fast",           { type = "spring", mass = 1,   stiffness = 500, dampening = 30 })
+hl.curve("fast",           { type = "spring", mass = 0.7,   stiffness = 700, dampening = 50 })
 
 
 hl.animation({ leaf = "global",        enabled = true,  speed = 1,   bezier = "default" })
